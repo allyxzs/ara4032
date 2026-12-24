@@ -1,0 +1,30 @@
+# Crystal
+/lib/
+/bin/
+.crystal/
+*.dwarf
+
+# Node / tooling
+node_modules/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local data
+*.local
+.env
+
+
+
+
+
+
+
+
+
+
+
+
