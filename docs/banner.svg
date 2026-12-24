@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="ARA 4032 Host — Street Carnival">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b45309"/><stop offset=".55" stop-color="#dc2626"/><stop offset="1" stop-color="#7c2d12"/></linearGradient></defs>
+  <rect width="1200" height="300" rx="24" fill="url(#g)"/>
+  <circle cx="1050" cy="55" r="90" fill="#ffffff" opacity=".18"/><circle cx="115" cy="270" r="110" fill="#000000" opacity=".16"/>
+  <text x="64" y="118" font-family="system-ui,sans-serif" font-size="64" font-weight="800" fill="#fff">🎤 ARA 4032 · Host</text>
+  <text x="66" y="178" font-family="system-ui,sans-serif" font-size="34" fill="#fff">Street Carnival — Crystal core, local-first, trilingual</text>
+  <text x="66" y="232" font-family="system-ui,sans-serif" font-size="26" fill="#ffedd5">EN · PT · ES — celebrations agent</text>
+</svg>
